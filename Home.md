@@ -14,11 +14,11 @@ Each deployment contains predictions for multiple what if scenarios, e.g. if set
 Each what if prediction contains 1) The hourly cost predictions and 2) The what if conditions based on which the predictions are made.
 ![What if Details](https://github.com/malikobaid/chariot_analytics/blob/master/Images/Each_whatif_prediction.png)
 
-A Complete (dummy) json output is given below and can be downloaded from  [[here|https://github.com/malikobaid/chariot_analytics/blob/master/Images/dummy_preditions.json]]
-
-### Errors
+## Errors
 In case of an error e.g. if data for a deployment is not available the output json for that particular deployment will only contain the deployment id and an error message as shown below.
 ![Deployment_Error](https://github.com/malikobaid/chariot_analytics/blob/master/Images/Deployment_Error.png)
+
+A Complete (dummy) json output can be downloaded from  [[here|https://github.com/malikobaid/chariot_analytics/blob/master/Images/dummy_preditions.json]]
 ***
 
 
