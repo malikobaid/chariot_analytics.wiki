@@ -7,5 +7,5 @@
 ## Pre-set heating schedule vs estimated heating on times
 ![estimated versus set heating schedule](https://github.com/malikobaid/chariot_analytics/blob/master/wiki/Images/House_Profile.png)
 
-## kWh consumption estimation vs actual measured kWh ([[loop energy moniter|https://www.loopenergysaver.com/product/dual-fuel/lifetime]].
+## kWh consumption estimation vs actual measured kWh ([[loop gas monitor kit|https://www.loopenergysaver.com/product/dual-fuel/lifetime]]).
 ![estimated vs measured kWh](https://github.com/malikobaid/chariot_analytics/blob/master/wiki/Images/Computed_KwH.png)
