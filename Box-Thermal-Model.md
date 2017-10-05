@@ -1,6 +1,4 @@
 # Box Thermal Model
-The analytics 
-
 
 ![eq main](http://mathurl.com/ydyblljp.png)
 
