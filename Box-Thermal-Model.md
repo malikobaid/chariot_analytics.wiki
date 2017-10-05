@@ -1,5 +1,4 @@
-# Box Thermal Model
-Define methadology to simulate temperature profile of a house i.e. internal temperature based on external temperature, leakage rate, heater output and set thermostat. Here we use the home thermal model based on the equation:
+Define methodology to simulate temperature profile of a house i.e. internal temperature based on external temperature, leakage rate, heater output and set thermostat. Here we use the home thermal model based on the equation:
 
 ![eq main](http://mathurl.com/ydyblljp.png)
 
