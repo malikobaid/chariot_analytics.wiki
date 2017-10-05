@@ -2,4 +2,5 @@
 The analytics 
 
 
-http://mathurl.com/ydgnob3l
+![eq test](http://mathurl.com/ydgnob3l.png)
+
