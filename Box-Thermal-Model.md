@@ -3,7 +3,7 @@ Define methadology to simulate temperature profile of a house i.e. internal temp
 
 ![eq main](http://mathurl.com/ydyblljp.png)
 
-Here ![eq T](http://mathurl.com/y8nrqgte.png) introduces hysteresis such that the thermostat does not continually cycle at the set point. Given the above equation the simulation of internal temperature is modeled using equation:
+Here ![eq T](http://mathurl.com/y8nrqgte.png) introduces hysteresis such that the thermostat does not continually cycle at the set point. Given the above equation the evolution of internal temperature is modelled using equation:
 
 ![eq temp change](http://mathurl.com/yafywggl.png)
 
