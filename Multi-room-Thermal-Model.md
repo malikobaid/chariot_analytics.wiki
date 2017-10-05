@@ -1,1 +1,0 @@
-# Multi-room Thermal Model
