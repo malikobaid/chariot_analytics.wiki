@@ -10,7 +10,7 @@ Assuming there are three deployments on the chariot server, the top level of the
 
 ![All Deployments](https://github.com/malikobaid/chariot_analytics/blob/master/wiki/Images/all_deployments.png)
 
-Each deployment contains predictions for multiple what if scenarios, e.g. if set point temperature is changed by +-2 [2,1,0,-1,2] and external temperature changes by +-2 [2,1,0,-1,2] i.e. (25 in total). 
+Each deployment contains predictions for multiple what if scenarios (configurable by changing the [[analytics_config.py|https://github.com/malikobaid/chariot_analytics/wiki/Analytics-Configuration-File]] file), e.g. if set point temperature is changed by +-2 [2,1,0,-1,2] and external temperature changes by +-2 [2,1,0,-1,2] i.e. (25 in total). 
 ![Prediction Details](https://github.com/malikobaid/chariot_analytics/blob/master/wiki/Images/deployment_prediction_details_txt.png)
 
 Each what if prediction contains 1) The hourly cost predictions and 2) The what if conditions based on which the predictions are made.
