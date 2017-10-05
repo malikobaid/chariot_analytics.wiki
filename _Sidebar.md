@@ -1,4 +1,3 @@
-# My menu
 * [Home][home]
 * [Analytics][analytics]
 * [Box Thermal Model][boxmodel]
