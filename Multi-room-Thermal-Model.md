@@ -2,7 +2,7 @@
 # (NOT IMPLEMENTED IN THIS REPO YET)
 
 ## Learning central heating/ boiler turn on times from multiple room temperature profiles
-<img src="https://github.com/malikobaid/chariot_analytics/blob/master/wiki/Images/House_Common_Times.png" width="48">
+<img src="https://github.com/malikobaid/chariot_analytics/blob/master/wiki/Images/House_Common_Times.png" width="600">
 
 ## Pre-set heating schedule vs estimated heating on times
 ![estimated versus set heating schedule](https://github.com/malikobaid/chariot_analytics/blob/master/wiki/Images/House_Profile.png)
