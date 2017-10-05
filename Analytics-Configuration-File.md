@@ -1,8 +1,8 @@
 # Configuration File
     APPDEFAULTS= {
     'server' : {
-        'token' : 'Token 25561de7971c2555e132180f1fc81020246bc92b',
-        'server_url' : 'http://ec2-34-248-108-216.eu-west-1.compute.amazonaws.com/api/'
+        'token' : 'Token <<Chariot Server Api key/token>>',
+        'server_url' : '<<Chariot Server URL>>'
     },
     'global': {
       'c_air': 1000,
