@@ -57,5 +57,5 @@
         'third_pass_thresh': 0.8
       }
     }
-  }
+    }
 
