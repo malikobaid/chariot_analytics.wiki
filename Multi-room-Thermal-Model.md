@@ -1,5 +1,4 @@
-# Multi-room Thermal Model 
-# (NOT IMPLEMENTED IN THIS REPO YET)
+# (NOT IMPLEMENTED IN YET)
 
 ## Learning central heating/ boiler turn on times from multiple room temperature profiles
 <img src="https://github.com/malikobaid/chariot_analytics/blob/master/wiki/Images/CommonTimes.png" size="200">
