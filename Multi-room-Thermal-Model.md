@@ -1,5 +1,8 @@
 # (NOT IMPLEMENTED IN YET)
 # Model Description
+<img src="https://github.com/malikobaid/chariot_analytics/blob/master/wiki/Images/MD_P1.png" size="200">
+<img src="https://github.com/malikobaid/chariot_analytics/blob/master/wiki/Images/MD_P2.png" size="200">
+<img src="https://github.com/malikobaid/chariot_analytics/blob/master/wiki/Images/MD_P3.png" size="200">
 
 ## Learning central heating/ boiler turn on times from multiple room temperature profiles
 <img src="https://github.com/malikobaid/chariot_analytics/blob/master/wiki/Images/CommonTimes.png" size="200">
