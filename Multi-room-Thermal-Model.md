@@ -1,6 +1,6 @@
 # (NOT IMPLEMENTED IN YET)
 # Model Description
-<img src="https://github.com/malikobaid/wiki/master/chariotanalytics/Images/MD_P1.png" size="200">
+<img src="https://github.com/malikobaid/wiki/blob/master/chariotanalytics/Images/MD_P1.png" size="200">
 <img src="https://github.com/malikobaid/wiki/chariotanalytics/Images/MD_P2.png" size="200">
 <img src="https://github.com/malikobaid/wiki/chariotanalytics/Images/MD_P3.png" size="200">
 
